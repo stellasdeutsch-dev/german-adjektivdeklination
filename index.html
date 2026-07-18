@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Adjektivdeklination · Окончания прилагательных. Гайд от Shyngys</title>
+<meta name="description" content="Окончания прилагательных в немецком: после der, после ein и без артикля. Принцип сигнала рода, три таблицы, тренажёр и озвучка. На примере футбола.">
+<meta name="theme-color" content="#06070d">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06070d; --bg2:#0b0f1c; --card:#111827; --card2:#161f33;
+  --ink:#fff; --muted:#8d97ad; --faint:#5a6379;
+  --line:rgba(255,255,255,.1); --line2:rgba(255,255,255,.2);
+  --gold:#f5c542; --gold2:#d4a017; --gold-soft:#fff0b8;
+  --akk:#ff6a3d; --dat:#38d6ff; --red:#ff4d5e;
+  --cond:'Barlow Condensed',Impact,sans-serif;
+  --sans:'Barlow',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.8,.25,1);
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px}
+img,svg{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-family:var(--cond);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.94}
+p{margin:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--gold);color:#000}
+.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--akk),var(--gold));z-index:300;width:0%}
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;transition:background .3s,padding .3s}
+.nav.scrolled{background:rgba(6,7,13,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:9px 16px}
+.brandlogo{display:flex;align-items:center;gap:10px}
+.brandlogo .mark{width:36px;height:30px;color:#fff;flex-shrink:0}
+.brandlogo .txt{font-family:var(--cond);font-weight:900;font-size:19px;text-transform:uppercase;letter-spacing:.04em;line-height:1}
+.brandlogo .txt small{display:block;font-family:var(--sans);font-weight:600;font-size:8.5px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-top:2px}
+.nav .menu{display:none;gap:22px;list-style:none;margin:0;padding:0}
+.nav .menu a{font-family:var(--cond);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);transition:.2s}
+.nav .menu a:hover{color:var(--gold)}
+.nav .navcta{font-family:var(--cond);font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.06em;background:var(--gold);color:#000;padding:10px 18px;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);transition:.2s;white-space:nowrap}
+.nav .navcta:active{transform:translateY(2px)}
+@media(min-width:960px){.nav{padding:18px 40px}.nav.scrolled{padding:12px 40px}.nav .menu{display:flex}}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:100px 16px 44px;overflow:hidden;
+  background:radial-gradient(90% 60% at 50% 0%,#3a2113 0%,transparent 62%),radial-gradient(60% 50% at 80% 90%,#2a1f10 0%,transparent 60%),var(--bg)}
+.pitch-lines{position:absolute;inset:0;pointer-events:none;opacity:.16}
+.pitch-lines svg{width:100%;height:100%}
+.spot{position:absolute;width:70vw;max-width:520px;height:70vw;max-height:520px;border-radius:50%;filter:blur(70px);pointer-events:none}
+.spot.a{background:radial-gradient(circle,rgba(255,106,61,.42),transparent 70%);top:-14%;right:-18%;animation:pulseG 9s ease-in-out infinite}
+.spot.d{background:radial-gradient(circle,rgba(245,197,66,.28),transparent 70%);bottom:-16%;left:-20%;animation:pulseG 11s ease-in-out infinite reverse}
+@keyframes pulseG{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.16);opacity:1}}
+.hero-inner{position:relative;z-index:2;max-width:1120px;margin:0 auto;width:100%}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-family:var(--cond);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);border:1px solid rgba(245,197,66,.4);padding:7px 13px;margin-bottom:22px;opacity:0;animation:fadeUp .6s var(--ease) .1s forwards}
+.kicker .dot{width:6px;height:6px;background:var(--akk);border-radius:50%;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(46px,13vw,128px);letter-spacing:-.02em}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:rise .85s var(--ease) forwards}
+.hero h1 .ln:nth-child(1)>span{animation-delay:.14s}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.28s}
+.hero h1 .a{color:var(--akk)}
+@keyframes rise{to{transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero .sub{margin-top:20px;font-size:clamp(15px,4.2vw,19px);color:var(--muted);max-width:540px;opacity:0;animation:fadeUp .7s var(--ease) .5s forwards}
+.hero .sub b{color:#fff;font-weight:600}
+.hero .acts{margin-top:28px;display:flex;gap:11px;flex-wrap:wrap;opacity:0;animation:fadeUp .7s var(--ease) .65s forwards}
+.btn{font-family:var(--cond);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.06em;padding:15px 26px;display:inline-flex;align-items:center;gap:9px;transition:.2s;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn.gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold) 45%,var(--gold2));color:#000}
+.btn.ghost{border:1px solid var(--line2);color:#fff}
+.btn:active{transform:translateY(2px)}
+.btn svg{width:15px;height:15px}
+.board{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:rgba(255,255,255,.03);opacity:0;animation:fadeUp .7s var(--ease) .8s forwards}
+.board .b{padding:14px 8px;text-align:center;border-right:1px solid var(--line)}
+.board .b:last-child{border-right:none}
+.board .b .lb{font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--faint);text-transform:uppercase}
+.board .b .vl{font-family:var(--cond);font-weight:900;font-size:clamp(15px,4.4vw,23px);margin-top:5px;line-height:1.1}
+.board .b .vl em{font-style:normal;color:var(--akk)}
+section{padding:60px 16px;position:relative}
+@media(min-width:960px){section{padding:96px 24px}}
+.wrap{max-width:1120px;margin:0 auto}
+.shead{margin-bottom:28px}
+.tag{display:inline-block;font-family:var(--cond);font-weight:800;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border-left:3px solid var(--gold);padding-left:9px;margin-bottom:12px}
+.h2{font-size:clamp(28px,8vw,60px);letter-spacing:-.015em}
+.h2 .a{color:var(--akk)}.h2 .gold{color:var(--gold)}
+.lead{font-size:clamp(15px,4.2vw,18px);color:var(--muted);max-width:640px;margin-top:14px}
+.lead b{color:#fff;font-weight:600}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.speak{width:32px;height:32px;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:.2s;color:#fff;background:transparent;border-radius:3px}
+.speak:active{transform:scale(.9)}
+.speak:hover{background:var(--gold);color:#000;border-color:var(--gold)}
+.speak.playing{background:var(--gold);color:#000;border-color:var(--gold);animation:sp .55s infinite}
+.speak svg{width:13px;height:13px}
+@keyframes sp{0%,100%{transform:scale(1)}50%{transform:scale(1.16)}}
+.story{border:1px solid var(--line);background:linear-gradient(180deg,var(--card),transparent);padding:24px 20px;font-size:clamp(16px,4.3vw,19px);line-height:1.65}
+@media(min-width:960px){.story{padding:36px}}
+.story p+p{margin-top:14px}
+.story b{color:var(--gold);font-weight:600}
+.story .ex{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:15px;font-style:italic;color:#dbe2f0;flex-wrap:wrap}
+.en-a{color:var(--akk);font-weight:700}
+/* signal cards */
+.sig{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+@media(min-width:760px){.sig{grid-template-columns:1fr 1fr;gap:18px}}
+.sc{position:relative;padding:24px 20px;border:1px solid var(--line);overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+.sc.on{background:linear-gradient(160deg,#1a2740,#0a121a 62%);border-color:rgba(56,214,255,.45)}
+.sc.off{background:linear-gradient(160deg,#3a2113,#0a121a 62%);border-color:rgba(255,106,61,.5)}
+.sc .t{font-family:var(--cond);font-weight:900;font-size:clamp(24px,7vw,34px);line-height:1}
+.sc.on .t{color:var(--dat)}.sc.off .t{color:var(--akk)}
+.sc .cs{font-family:var(--cond);font-weight:800;font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:7px}
+.sc .d{color:var(--muted);font-size:14.5px;margin-top:12px}
+.sc .ex{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;flex-wrap:wrap}
+.sc .ru{color:var(--muted);font-size:13px;margin-top:8px}
+/* tabs + table */
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.tab{padding:14px 8px;border:1px solid var(--line);background:var(--card);font-family:var(--cond);font-weight:800;font-size:clamp(13px,3.4vw,16px);transition:.2s;text-align:center;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.tab:active{transform:translateY(2px)}
+.tab.on{background:var(--akk);color:#000;border-color:var(--akk)}
+.tabnote{margin-top:14px;border:1px solid var(--line);background:var(--card);padding:16px 18px;font-size:14.5px;color:var(--muted)}
+.tabnote b{color:#fff}
+.tablewrap{border:1px solid var(--line);margin-top:14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:560px}
+thead th{background:rgba(255,255,255,.05);font-family:var(--cond);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 12px;text-align:left}
+tbody td{padding:12px;border-top:1px solid var(--line);font-size:15px}
+tbody tr:hover{background:rgba(255,255,255,.03)}
+td.cs{font-family:var(--cond);font-weight:800;font-size:14px;color:var(--gold);width:96px;text-transform:uppercase;letter-spacing:.06em}
+.end{color:var(--akk);font-weight:700}
+/* rule chips */
+.rules{display:grid;grid-template-columns:1fr;gap:14px;margin-top:22px}
+@media(min-width:720px){.rules{grid-template-columns:1fr 1fr}}
+.rule{border:1px solid var(--line);background:var(--card);padding:20px}
+.rule .rt{font-family:var(--cond);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--akk)}
+.rule h3{font-size:22px;margin-top:8px;color:#fff}
+.rule .d{color:var(--muted);font-size:14.5px;margin-top:9px}
+.rule .ex{margin-top:13px;display:flex;align-items:center;gap:10px;font-size:15px;font-style:italic;color:#dbe2f0;flex-wrap:wrap}
+/* trainer */
+.trainer{border:1px solid var(--line);background:var(--card);padding:22px;margin-top:8px}
+@media(min-width:960px){.trainer{padding:32px}}
+.trainer .q{font-family:var(--cond);font-weight:900;font-size:clamp(22px,6vw,34px);line-height:1.1}
+.trainer .qs{color:var(--muted);font-size:14px;margin-top:8px;margin-bottom:18px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{padding:15px 17px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:16px;font-weight:600;text-align:left;transition:.2s;color:#fff}
+.opt:active{transform:translateY(2px)}
+.opt.correct{border-color:#00d47a;background:rgba(0,212,122,.14);color:#9df5cd}
+.opt.wrong{border-color:var(--red);background:rgba(255,77,94,.12);color:#ffb3ba}
+.opt .fb{display:block;font-weight:400;font-size:13px;margin-top:6px;opacity:0;max-height:0;overflow:hidden;transition:.3s;color:var(--muted)}
+.opt.correct .fb,.opt.wrong .fb{opacity:1;max-height:90px}
+.counter{margin-top:16px;font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);text-align:center}
+/* AD */
+.ad{position:relative;margin:0 12px;padding:52px 20px;border:1px solid rgba(245,197,66,.35);overflow:hidden;background:radial-gradient(80% 70% at 50% 0%,#1d2740 0%,transparent 60%),linear-gradient(180deg,#0c1120,#06070d)}
+@media(min-width:960px){.ad{margin:0 20px;padding:80px 48px}}
+.ad .glow{position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:80vw;max-width:600px;height:60vw;max-height:400px;background:radial-gradient(circle,rgba(245,197,66,.22),transparent 70%);filter:blur(50px);pointer-events:none}
+.ad .in{position:relative;z-index:2;max-width:1000px;margin:0 auto;text-align:center}
+.ad .mark{width:92px;height:78px;margin:0 auto 16px;color:#fff}
+.ad .adkick{font-family:var(--cond);font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.ad h2{font-size:clamp(28px,7.5vw,56px);margin-top:12px}
+.ad h2 .gold{color:var(--gold)}
+.ad .adsub{color:var(--muted);font-size:16px;max-width:580px;margin:16px auto 0}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:12px}
+.shot{flex:0 0 84%;scroll-snap-align:center;margin:0;border:1px solid var(--line);background:var(--card);overflow:hidden;text-align:left}
+.shot img{width:100%;height:auto;border-bottom:1px solid var(--line)}
+.shot figcaption{padding:13px 15px;font-size:13px;color:var(--muted)}
+.shot figcaption b{display:block;font-family:var(--cond);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.05em;color:#fff;margin-bottom:5px}
+@media(min-width:900px){.shots{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding-bottom:0}.shot{flex:none}}
+.shothint{font-size:12px;color:var(--faint);margin-top:6px}
+@media(min-width:900px){.shothint{display:none}}
+.adfeat{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px;text-align:left}
+@media(min-width:720px){.adfeat{grid-template-columns:repeat(3,1fr)}}
+.af{border:1px solid var(--line);background:rgba(255,255,255,.03);padding:18px}
+.af .n{font-family:var(--cond);font-weight:900;font-size:13px;color:var(--gold);letter-spacing:.1em}
+.af h4{font-family:var(--cond);font-weight:800;font-size:19px;text-transform:uppercase;margin:8px 0 0;color:#fff}
+.af p{color:var(--muted);font-size:14px;margin-top:7px}
+.ad .adcta{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ad .note{margin-top:14px;font-size:12.5px;color:var(--faint)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;font-family:var(--cond);font-weight:800;font-size:clamp(17px,4.8vw,23px);text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pl{color:var(--gold);font-size:26px;font-weight:300;transition:transform .3s var(--ease);flex-shrink:0;line-height:1}
+.faq details[open] summary .pl{transform:rotate(45deg)}
+.faq .ans{padding:0 0 20px;color:var(--muted);font-size:15px;max-width:780px;line-height:1.65}
+.faq .ans i{color:#fff;font-style:italic}
+.footer{border-top:1px solid var(--line);padding:44px 16px 40px;margin-top:20px}
+.footer .wrap{display:flex;flex-direction:column;gap:26px}
+@media(min-width:760px){.footer .wrap{flex-direction:row;justify-content:space-between;align-items:flex-start}}
+.footer .desc{color:var(--muted);font-size:13.5px;max-width:280px;margin-top:12px}
+.fcols{display:flex;gap:40px;flex-wrap:wrap}
+.fcol h5{font-family:var(--cond);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 12px}
+.fcol a{display:block;font-size:14.5px;color:var(--muted);margin-bottom:9px;transition:.2s}
+.fcol a:hover{color:var(--gold)}
+.fbase{max-width:1120px;margin:34px auto 0;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--cond);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="stellasMark" viewBox="0 0 200 165">
+  <g fill="currentColor">
+    <path d="M100 60c-3.6 0-7 1.6-9.4 4.4-1.9 2.3-3.6 5-5.6 7.2-1 1.1-2.2 2-3.5 2.6-.6.3-.6.6.1.7 2 .3 4-.1 5.8-1 1-.5 1.1-.3.5.5-1.3 1.8-3 3.2-5 4.1-.7.3-.7.7.1.8 1.5.3 3.1.1 4.5-.5.8-.3 1-.1.7.6-1 2.4-2 4.8-2.6 7.3-1.3 5.1-1.5 10.4-1.5 15.6 0 6.6.3 13.1.4 19.7 0 .8.2 1 .8.5 1.4-1.1 2.6-2.5 3.5-4 .4-.7.7-.6.8.2.3 2.6.8 5.2 1.7 7.7.3.8.7.8 1 0 .9-2.4 1.5-4.9 1.8-7.4.1-.9.4-1 .9-.2 1 1.7 2.4 3.2 4 4.4.6.4.8.2.8-.5.1-6.6.4-13.1.4-19.7 0-5.2-.2-10.5-1.5-15.6-.6-2.5-1.6-4.9-2.6-7.3-.3-.7-.1-.9.7-.6 1.4.6 3 .8 4.5.5.8-.1.8-.5.1-.8-2-.9-3.7-2.3-5-4.1-.6-.8-.5-1 .5-.5 1.8.9 3.8 1.3 5.8 1 .7-.1.7-.4.1-.7-1.3-.6-2.5-1.5-3.5-2.6-2-2.2-3.7-4.9-5.6-7.2-2.4-2.8-5.8-4.4-9.4-4.4z"/>
+    <path d="M88 66.5c-4.6-4.6-10.2-8.3-16.1-11.2C60.5 49.6 47.9 46.4 35.6 43c-3-.8-6-1.7-8.8-3-.7-.3-1 .1-.6.7 3.9 6.4 9.4 11.7 15.5 16 6.9 4.9 14.5 8.7 22.3 11.9 1 .4.9.8-.2.7-9.6-.9-19-3.3-27.9-7-.8-.3-1.1.1-.6.8 5.2 6.7 12.2 11.7 19.8 15.3 6.9 3.3 14.3 5.5 21.7 7.1 1 .2 1 .7-.1.7-8.8.3-17.6-.7-26.1-2.9-.8-.2-1.1.3-.5.9 5.9 5.9 13.5 9.6 21.4 11.9 6.5 1.9 13.2 2.9 20 3.4 1 .1 1.1.6.1.8-7 1.5-14.2 1.9-21.3 1.2-.8-.1-1 .4-.4.9 5.4 4.3 12.2 6.4 19 7.2 5.6.7 11.3.5 16.9-.1"/>
+    <path d="M112 66.5c4.6-4.6 10.2-8.3 16.1-11.2 11.4-5.7 24-8.9 36.3-12.3 3-.8 6-1.7 8.8-3 .7-.3 1 .1.6.7-3.9 6.4-9.4 11.7-15.5 16-6.9 4.9-14.5 8.7-22.3 11.9-1 .4-.9.8.2.7 9.6-.9 19-3.3 27.9-7 .8-.3 1.1.1.6.8-5.2 6.7-12.2 11.7-19.8 15.3-6.9 3.3-14.3 5.5-21.7 7.1-1 .2-1 .7.1.7 8.8.3 17.6-.7 26.1-2.9.8-.2 1.1.3.5.9-5.9 5.9-13.5 9.6-21.4 11.9-6.5 1.9-13.2 2.9-20 3.4-1 .1-1.1.6-.1.8 7 1.5 14.2 1.9 21.3 1.2.8-.1 1 .4.4.9-5.4 4.3-12.2 6.4-19 7.2-5.6.7-11.3.5-16.9-.1"/>
+    <path d="M100 22.5c.5 0 .9.3 1.1.8l4.2 12.4c.2.6.6 1 1.2 1.2l12.4 4.2c1 .3 1 1.8 0 2.1l-12.4 4.2c-.6.2-1 .6-1.2 1.2l-4.2 12.4c-.3 1-1.8 1-2.1 0l-4.2-12.4c-.2-.6-.6-1-1.2-1.2l-12.4-4.2c-1-.3-1-1.8 0-2.1l12.4-4.2c.6-.2 1-.6 1.2-1.2l4.2-12.4c.2-.5.6-.8 1.1-.8z"/>
+    <path d="M62 34.5c.4 0 .7.2.8.6l2.2 6.4c.1.3.3.5.6.6l6.4 2.2c.7.2.7 1.2 0 1.4l-6.4 2.2c-.3.1-.5.3-.6.6l-2.2 6.4c-.2.7-1.2.7-1.4 0l-2.2-6.4c-.1-.3-.3-.5-.6-.6l-6.4-2.2c-.7-.2-.7-1.2 0-1.4l6.4-2.2c.3-.1.5-.3.6-.6l2.2-6.4c.1-.4.4-.6.8-.6z"/>
+    <path d="M136 30.5c.4 0 .7.2.8.6l1.9 5.5c.1.3.3.5.6.6l5.5 1.9c.7.2.7 1.2 0 1.4l-5.5 1.9c-.3.1-.5.3-.6.6l-1.9 5.5c-.2.7-1.2.7-1.4 0l-1.9-5.5c-.1-.3-.3-.5-.6-.6l-5.5-1.9c-.7-.2-.7-1.2 0-1.4l5.5-1.9c.3-.1.5-.3.6-.6l1.9-5.5c.1-.4.4-.6.8-.6z"/>
+    <path d="M163 48c.3-.4.9 0 .7.5-1.7 4-1 8.8 2 12.1.4.4 0 1-.5.8-5-1.7-8-6.9-6.8-12 .1-.5.3-1 .6-1.4z"/>
+  </g>
+</symbol>
+</svg>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="brandlogo">
+    <svg class="mark" aria-hidden="true"><use href="#stellasMark"/></svg>
+    <span class="txt">Stellas<small>Deutsch</small></span>
+  </a>
+  <ul class="menu">
+    <li><a href="#core">Принцип</a></li>
+    <li><a href="#tables">Таблицы</a></li>
+    <li><a href="#quick">Быстро</a></li>
+    <li><a href="#trainer">Тренажёр</a></li>
+  </ul>
+  <a href="#stellas" class="navcta">Платформа</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="pitch-lines" aria-hidden="true">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="none">
+      <rect x="10" y="10" width="380" height="280" fill="none" stroke="#fff" stroke-width="1"/>
+      <line x1="200" y1="10" x2="200" y2="290" stroke="#fff" stroke-width="1"/>
+      <circle cx="200" cy="150" r="52" fill="none" stroke="#fff" stroke-width="1"/>
+      <rect x="10" y="90" width="60" height="120" fill="none" stroke="#fff" stroke-width="1"/>
+      <rect x="330" y="90" width="60" height="120" fill="none" stroke="#fff" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="spot a"></div><div class="spot d"></div>
+  <div class="hero-inner">
+    <span class="kicker"><span class="dot"></span> Deutsch × Fußball · Adjektivdeklination</span>
+    <h1>
+      <span class="ln"><span>Окончание</span></span>
+      <span class="ln"><span>решает <span class="a">сосед</span></span></span>
+    </h1>
+    <p class="sub">Самая страшная таблица немецкого на самом деле про одно: <b>кто показывает род</b>. Если артикль уже сказал, прилагательное отдыхает. Если промолчал, работает само.</p>
+    <div class="acts">
+      <a href="#core" class="btn gold">Понять принцип
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#trainer" class="btn ghost">Сразу тренажёр</a>
+    </div>
+    <div class="board">
+      <div class="b"><div class="lb">после der</div><div class="vl">der gut<em>e</em></div></div>
+      <div class="b"><div class="lb">после ein</div><div class="vl">ein gut<em>er</em></div></div>
+      <div class="b"><div class="lb">без артикля</div><div class="vl">gut<em>er</em></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="intro">
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Разминка</span>
+      <h2 class="h2">Почему все<br>боятся <span class="gold">этой темы</span></h2>
+    </div>
+    <div class="story">
+      <p>Открываешь учебник, видишь три таблицы по двенадцать клеток. Сорок восемь окончаний. Закрываешь учебник.</p>
+      <p>Я сам месяц обходил тему стороной. А потом дошло: там не сорок восемь правил. Там <b>одно</b>.</p>
+      <p>Немецкому важно, чтобы род и падеж кто-то показал. Один раз. Если это сделал артикль, прилагательное просто добирает <b>-e</b> или <b>-en</b>. Если артикля нет или он невнятный, прилагательное берёт сигнал на себя.</p>
+    </div>
+  </div>
+</section>
+
+<section id="core" style="background:var(--bg2)">
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Главный принцип</span>
+      <h2 class="h2">Кто подаёт <span class="gold">сигнал</span></h2>
+      <p class="lead">Смотри на артикль перед прилагательным. Он показывает род или нет? От этого зависит окончание.</p>
+    </div>
+    <div class="sig">
+      <div class="sc on">
+        <div class="t">Артикль сказал</div>
+        <div class="cs">der · die · das · dieser</div>
+        <div class="d">Род уже понятен из артикля. Прилагательному работать не надо, оно берёт слабое окончание: <b style="color:var(--dat)">-e</b> или <b style="color:var(--dat)">-en</b>.</div>
+        <div class="ex"><span>der gut<span class="en-a">e</span> Spieler</span><button class="speak" data-say="der gute Spieler"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+        <div class="ru">Артикль der уже кричит «мужской род». Прилагательное расслабляется.</div>
+      </div>
+      <div class="sc off">
+        <div class="t">Артикль промолчал</div>
+        <div class="cs">ein · kein · mein · без артикля</div>
+        <div class="d">По слову <i>ein</i> не понять, мужской это род или средний. Тогда сигнал подаёт прилагательное: <b style="color:var(--akk)">-er</b>, <b style="color:var(--akk)">-es</b>.</div>
+        <div class="ex"><span>ein gut<span class="en-a">er</span> Spieler</span><button class="speak" data-say="ein guter Spieler"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+        <div class="ru">ein молчит про род, поэтому -er берёт эту работу на себя.</div>
+      </div>
+    </div>
+    <div class="story" style="margin-top:20px">
+      <p>Сравни на футболе: <b>der beste Spieler</b> и <b>ein besserer Spieler</b>. В первом случае артикль уже всё сказал. Во втором прилагательное вынуждено показывать род само.</p>
+      <div class="ex"><span>Messi ist der best<span class="en-a">e</span> Spieler. Ronaldo ist ein groß<span class="en-a">er</span> Spieler.</span><button class="speak" data-say="Messi ist der beste Spieler. Ronaldo ist ein großer Spieler."><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section id="tables">
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Три схемы</span>
+      <h2 class="h2">Все окончания<br>в <span class="gold">трёх таблицах</span></h2>
+      <p class="lead">Переключай вкладки. Прилагательное везде <b>gut</b>, меняется только окружение.</p>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="tabnote" id="tabNote"></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Падеж</th><th>м. род</th><th>ж. род</th><th>ср. род</th><th>мн. число</th></tr></thead>
+        <tbody id="declTable"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="quick" style="background:var(--bg2)">
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Быстрые правила</span>
+      <h2 class="h2">Что запомнить,<br>если <span class="gold">лень</span></h2>
+      <p class="lead">Эти четыре подсказки закрывают почти все реальные фразы.</p>
+    </div>
+    <div class="rules">
+      <div class="rule">
+        <div class="rt">Правило 01</div>
+        <h3>После der почти всегда -en</h3>
+        <div class="d">Из двенадцати клеток только пять берут <b style="color:#fff">-e</b>: именительный всех трёх родов и винительный женского и среднего. Всё остальное <b style="color:#fff">-en</b>.</div>
+        <div class="ex"><span>den gut<span class="en-a">en</span> Spieler, mit dem gut<span class="en-a">en</span> Spieler</span><button class="speak" data-say="den guten Spieler, mit dem guten Spieler"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+      <div class="rule">
+        <div class="rt">Правило 02</div>
+        <h3>После ein отличаются три клетки</h3>
+        <div class="d">Только там, где <i>ein</i> не показывает род: <b style="color:#fff">ein guter</b> (м.), <b style="color:#fff">ein gutes</b> (ср.), и <b style="color:#fff">eine gute</b> (ж.). Дальше везде -en.</div>
+        <div class="ex"><span>ein gut<span class="en-a">es</span> Spiel, eine gut<span class="en-a">e</span> Mannschaft</span><button class="speak" data-say="ein gutes Spiel, eine gute Mannschaft"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+      <div class="rule">
+        <div class="rt">Правило 03</div>
+        <h3>Без артикля бери окончание der</h3>
+        <div class="d">Нет артикля, значит прилагательное заменяет его целиком и копирует его окончание: der → <b style="color:#fff">-er</b>, das → <b style="color:#fff">-es</b>, die → <b style="color:#fff">-e</b>.</div>
+        <div class="ex"><span>gut<span class="en-a">er</span> Fußball, gut<span class="en-a">es</span> Spiel</span><button class="speak" data-say="guter Fußball, gutes Spiel"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+      <div class="rule">
+        <div class="rt">Правило 04</div>
+        <h3>Множественное почти всё -en</h3>
+        <div class="d">С артиклем во множественном всегда <b style="color:#fff">-en</b>: <i>die guten, meinen guten, keinen guten</i>. Без артикля во множественном <b style="color:#fff">-e</b>: <i>gute Spieler</i>.</div>
+        <div class="ex"><span>die gut<span class="en-a">en</span> Spieler, aber: gut<span class="en-a">e</span> Spieler</span><button class="speak" data-say="die guten Spieler, gute Spieler"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 2 4 6H1v4h3l4 4zM11 5a3 3 0 010 6"/></svg></button></div>
+      </div>
+    </div>
+    <div class="story" style="margin-top:22px">
+      <p>И ещё одно, про что забывают. После глагола <b>sein</b> прилагательное вообще без окончания: <i>Der Spieler ist gut.</i> Окончание нужно только тогда, когда прилагательное стоит <b>перед существительным</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="trainer">
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Тренировка</span>
+      <h2 class="h2">Пять <span class="gold">мячей</span></h2>
+      <p class="lead">Сначала посмотри на артикль. Потом решай.</p>
+    </div>
+    <div class="trainer" id="trainerBox"></div>
+  </div>
+</section>
+
+<section id="stellas" style="padding-left:0;padding-right:0">
+  <div class="ad reveal">
+    <div class="glow"></div>
+    <div class="in">
+      <svg class="mark" aria-hidden="true"><use href="#stellasMark"/></svg>
+      <div class="adkick">Stellas Deutsch · платформа</div>
+      <h2>Весь немецкий<br><span class="gold">в одном месте</span></h2>
+      <p class="adsub">Этот гайд одна тема. На платформе собрана вся система: грамматика по уровням, интервальные повторения слов, трекер привычек и план. Вот как это выглядит внутри.</p>
+
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/platform-dashboard.jpg" alt="Главная страница платформы Stellas с навигацией и подборкой ресурсов" loading="lazy" width="1400" height="915">
+          <figcaption><b>Главная A0 – A2</b>Навигация по грамматике и лексике, план, заметки и подборка ресурсов: ютуб, мультфильмы, книги, подкасты, приложения.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/platform-grammar.jpg" alt="Раздел грамматики на платформе Stellas" loading="lazy" width="1400" height="915">
+          <figcaption><b>Грамматика</b>Всё по полочкам от основ: алфавит, правила чтения и произношения, дальше падежи, времена и склонения.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/platform-flashcards.jpg" alt="Флешкарты и система интервальных повторений" loading="lazy" width="1400" height="915">
+          <figcaption><b>Интервальные повторения</b>Флешкарты по уровням A1 – C1. Перевод можно скрыть, отметка Review Today подсказывает, что повторить сегодня.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/platform-habits.jpg" alt="Трекер привычек на платформе Stellas" loading="lazy" width="1400" height="915">
+          <figcaption><b>Трекер привычек</b>Чтение, слушание, разговорная практика и письмо. Стрики по дням, чтобы не бросить через неделю.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/platform-wheel.jpg" alt="Диаграмма The Wheel с распределением минут по аспектам языка" loading="lazy" width="1400" height="915">
+          <figcaption><b>The Wheel</b>Записываешь минуты по каждому аспекту и видишь в круге перекос: где грамматика съела всё время, а разговор просел.</figcaption>
+        </figure>
+      </div>
+      <div class="shothint">Листай вбок, чтобы посмотреть все экраны</div>
+
+      <div class="adfeat">
+        <div class="af"><div class="n">01</div><h4>Система, а не набор уроков</h4><p>Грамматика, лексика, привычки и план связаны между собой. Видно, что делать сегодня и куда это ведёт.</p></div>
+        <div class="af"><div class="n">02</div><h4>Слова не забываются</h4><p>Интервальные повторения сами поднимают слово ровно тогда, когда мозг готов его потерять.</p></div>
+        <div class="af"><div class="n">03</div><h4>Видно прогресс</h4><p>Стрики и колесо аспектов показывают правду: сколько ты реально слушал, читал и говорил за неделю.</p></div>
+      </div>
+
+      <div class="adcta">
+        <a href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener" class="btn gold">Забрать платформу
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#core" class="btn ghost">Сначала дочитать гайд</a>
+      </div>
+      <div class="note">Оплата через LavaTop. Доступ открывается сразу после покупки.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="shead">
+      <span class="tag">Разбор после матча</span>
+      <h2 class="h2">Частые <span class="gold">вопросы</span></h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Реально ли выучить это без зубрёжки таблиц?<span class="pl">+</span></summary>
+        <div class="ans">Да, если держать в голове принцип сигнала. Спроси себя: артикль уже показал род? Если да, ставь <i>-e</i> в именительном и <i>-en</i> почти везде дальше. Если артикля нет или это <i>ein</i>, прилагательное само показывает род через <i>-er</i> или <i>-es</i>. Таблицы после этого нужны только для проверки.</div>
+      </details>
+      <details>
+        <summary>А kein и mein это как der или как ein?<span class="pl">+</span></summary>
+        <div class="ans">Как <i>ein</i>. Вся семья <i>kein, mein, dein, sein, ihr, unser, euer</i> склоняется по схеме неопределённого артикля. Только во множественном они ведут себя как определённый артикль, потому что там форма рода видна: <i>meine guten Freunde</i>.</div>
+      </details>
+      <details>
+        <summary>Когда прилагательное вообще без окончания?<span class="pl">+</span></summary>
+        <div class="ans">Когда оно стоит после глаголов <i>sein, werden, bleiben</i> и не перед существительным: <i>Der Spieler ist gut. Das Spiel wird interessant.</i> Также без окончания наречия: <i>Er spielt gut.</i> Окончание появляется только перед существительным.</div>
+      </details>
+      <details>
+        <summary>Что с прилагательными на -e и -er?<span class="pl">+</span></summary>
+        <div class="ans">У <i>teuer</i> при склонении выпадает e: <i>ein teures Auto</i>. У <i>hoch</i> выпадает c: <i>ein hohes Gebäude</i>. У <i>dunkel</i> тоже выпадает e: <i>ein dunkles Zimmer</i>. Такие мелочи проще запомнить в живой фразе, чем правилом.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <a href="#top" class="brandlogo">
+        <svg class="mark" aria-hidden="true"><use href="#stellasMark"/></svg>
+        <span class="txt">Stellas<small>Deutsch</small></span>
+      </a>
+      <div class="desc">Немецкий по-человечески. Гайды, тренажёры и система для быта и экзамена.</div>
+    </div>
+    <div class="fcols">
+      <div class="fcol">
+        <h5>Гайд</h5>
+        <a href="#core">Принцип сигнала</a>
+        <a href="#tables">Три таблицы</a>
+        <a href="#quick">Быстрые правила</a>
+      </div>
+      <div class="fcol">
+        <h5>Ещё</h5>
+        <a href="#trainer">Тренажёр</a>
+        <a href="#stellas">Платформа</a>
+        <a href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Купить доступ</a>
+      </div>
+    </div>
+  </div>
+  <div class="fbase"><span>Adjektivdeklination · A2 – B1</span><span>Гайд от Shyngys · Stellas</span></div>
+</footer>
+
+<script>
+function speak(t,btn){if(!('speechSynthesis'in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';u.rate=.92;if(btn){btn.classList.add('playing');u.onend=()=>btn.classList.remove('playing');u.onerror=()=>btn.classList.remove('playing')}speechSynthesis.speak(u)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.getAttribute('data-say'),b)});
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>30);const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+function e(s){return s.replace(/\|(\w+)/g,'<span class="end">$1</span>')}
+const TABS=[
+  {name:'После der',note:'<b>Слабое склонение.</b> Артикль уже показал род и падеж, поэтому прилагательное берёт только -e или -en. Клеток с -e всего пять.',
+   rows:[
+    ['Nom','der gut|e Spieler','die gut|e Elf','das gut|e Spiel','die gut|en Spieler'],
+    ['Akk','den gut|en Spieler','die gut|e Elf','das gut|e Spiel','die gut|en Spieler'],
+    ['Dat','dem gut|en Spieler','der gut|en Elf','dem gut|en Spiel','den gut|en Spielern'],
+    ['Gen','des gut|en Spielers','der gut|en Elf','des gut|en Spiels','der gut|en Spieler'],
+   ]},
+  {name:'После ein',note:'<b>Смешанное склонение.</b> Там, где ein не показывает род (муж. и ср. в именительном, ср. в винительном), прилагательное подаёт сигнал само: -er и -es.',
+   rows:[
+    ['Nom','ein gut|er Spieler','eine gut|e Elf','ein gut|es Spiel','keine gut|en Spieler'],
+    ['Akk','einen gut|en Spieler','eine gut|e Elf','ein gut|es Spiel','keine gut|en Spieler'],
+    ['Dat','einem gut|en Spieler','einer gut|en Elf','einem gut|en Spiel','keinen gut|en Spielern'],
+    ['Gen','eines gut|en Spielers','einer gut|en Elf','eines gut|en Spiels','keiner gut|en Spieler'],
+   ]},
+  {name:'Без артикля',note:'<b>Сильное склонение.</b> Артикля нет вообще, значит прилагательное копирует окончание определённого артикля и работает за двоих.',
+   rows:[
+    ['Nom','gut|er Fußball','gut|e Leistung','gut|es Spiel','gut|e Spieler'],
+    ['Akk','gut|en Fußball','gut|e Leistung','gut|es Spiel','gut|e Spieler'],
+    ['Dat','gut|em Fußball','gut|er Leistung','gut|em Spiel','gut|en Spielern'],
+    ['Gen','gut|en Fußballs','gut|er Leistung','gut|en Spiels','gut|er Spieler'],
+   ]},
+];
+const tabsEl=document.getElementById('tabs'),noteEl=document.getElementById('tabNote'),tbodyEl=document.getElementById('declTable');
+TABS.forEach((t,i)=>{const b=document.createElement('button');b.className='tab'+(i===0?' on':'');b.textContent=t.name;b.onclick=()=>{tabsEl.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');drawTab(i)};tabsEl.appendChild(b)});
+function drawTab(i){const t=TABS[i];noteEl.innerHTML=t.note;
+  tbodyEl.innerHTML=t.rows.map(r=>`<tr><td class="cs">${r[0]}</td><td>${e(r[1])}</td><td>${e(r[2])}</td><td>${e(r[3])}</td><td>${e(r[4])}</td></tr>`).join('');
+}
+drawTab(0);
+
+const QS=[
+  {q:'Messi ist der ___ Spieler der Welt.',s:'Артикль der уже показал род.',o:[
+    {t:'beste',ok:true,f:'Верно. После der в именительном мужском окончание -e.'},
+    {t:'bester',ok:false,f:'-er нужен там, где артикль молчит, а тут стоит der.'},
+    {t:'besten',ok:false,f:'-en идёт в других падежах, а тут именительный.'}]},
+  {q:'Ronaldo ist ein ___ Spieler.',s:'ein не показывает род.',o:[
+    {t:'großer',ok:true,f:'Да. ein молчит, поэтому прилагательное берёт -er.'},
+    {t:'große',ok:false,f:'-e ставят после der, а не после ein в мужском роде.'},
+    {t:'großen',ok:false,f:'-en тут рано, это именительный падеж.'}]},
+  {q:'Ich sehe den ___ Spieler.',s:'Винительный, мужской род, артикль den.',o:[
+    {t:'guten',ok:true,f:'Точно. В винительном мужского всегда -en.'},
+    {t:'gute',ok:false,f:'-e в мужском только в именительном.'},
+    {t:'guter',ok:false,f:'-er тут не нужен, артикль den уже всё показал.'}]},
+  {q:'Das ist ein ___ Spiel.',s:'Средний род, ein молчит.',o:[
+    {t:'gutes',ok:true,f:'Верно. ein не показывает средний род, поэтому -es.'},
+    {t:'gute',ok:false,f:'-e для женского рода после eine.'},
+    {t:'guten',ok:false,f:'-en в среднем роде тут не подходит.'}]},
+  {q:'___ Fußball macht Spaß.',s:'Артикля нет вообще.',o:[
+    {t:'Guter',ok:true,f:'Да. Без артикля прилагательное копирует окончание der.'},
+    {t:'Gute',ok:false,f:'-e здесь не покажет мужской род.'},
+    {t:'Gutes',ok:false,f:'-es это средний род, а Fußball мужского.'}]},
+];
+let qi=0,score=0;const tbx=document.getElementById('trainerBox');
+function draw(){const it=QS[qi];
+  tbx.innerHTML=`<div class="q">${it.q}</div><div class="qs">${it.s}</div><div class="opts"></div><div class="counter">Удар ${qi+1} из ${QS.length} · голов ${score}</div>`;
+  const box=tbx.querySelector('.opts');
+  it.o.forEach(o=>{const b=document.createElement('button');b.className='opt';b.innerHTML=`${o.t}<span class="fb">${o.f}</span>`;
+    b.onclick=()=>{if(box.dataset.done)return;box.dataset.done=1;b.classList.add(o.ok?'correct':'wrong');
+      if(o.ok)score++;else{const c=[...box.children].find(x=>x.textContent.startsWith(it.o.find(z=>z.ok).t));c&&c.classList.add('correct')}
+      setTimeout(()=>{qi++;qi<QS.length?draw():done()},1700)};
+    box.appendChild(b)})}
+function done(){tbx.innerHTML=`<div class="q">Финальный свисток. ${score} из ${QS.length}</div><div class="qs">${score===QS.length?'Самая страшная таблица немецкого больше не страшная.':'Норм игра. Вернись к принципу сигнала и выходи на второй тайм.'}</div><div class="opts"><button class="opt" onclick="qi=0;score=0;draw()">Ещё раз</button></div>`}
+draw();
+</script>
+</body>
+</html>
